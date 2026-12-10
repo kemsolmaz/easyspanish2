@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vamos — Gramer</title>
+<meta name="description" content="35 ünitelik İspanyolca gramer bölümü: resimli anlatım, örnek cümleler ve otomatik kontrol edilen alıştırmalar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/grammar/grammar.css">
+</head>
+<body>
+<div class="grain-bg"></div>
+
+<nav>
+  <div class="brand">
+    <a href="index.html" class="back-link">← <span class="mark" style="font-size:18px;">Vamos</span></a>
+  </div>
+  <div class="nav-tools"><span class="who">öğrenci</span><button id="vgStudent" type="button" title="Öğrenci değiştir">Misafir</button></div>
+</nav>
+
+<main>
+  <header class="vg-hub-hero">
+    <div class="eyebrow-light">Gramer · 35 ünite · A1 → A2</div>
+    <h1>Kuralı gör, <em>cümleyi kur,</em> kendini dene.</h1>
+    <p>Temelden başlayıp adım adım ilerleyen eksiksiz bir gramer kursu. Her ünitede önce resimli bir sahneyle yapıyı fark ediyorsun, sonra tablolarla biçimi, örnek cümlelerle kullanımı görüyorsun; en sonda da otomatik kontrol edilen alıştırmalarla kendini sınıyorsun. Puanların kendi adınla kaydedilir.</p>
+    <div class="vg-method">
+      <div><div class="k">01</div><h4>Gözlemle</h4><p>Konuşma balonlu resimli sahne. Balona tıkla, sesli dinle.</p></div>
+      <div><div class="k">02</div><h4>Biçim</h4><p>Çekim tabloları ve kalıplar; değişen kısımlar vurgulu.</p></div>
+      <div><div class="k">03</div><h4>Kullanım</h4><p>Numaralı kurallar, sesli örnek cümleler ve Türkçe karşılıkları.</p></div>
+      <div><div class="k">04</div><h4>Alıştırma</h4><p>Boşluk doldurma, seçme, sıralama, eşleştirme, dönüştürme.</p></div>
+    </div>
+  </header>
+
+  <div id="vg-hub-stats"></div>
+  <div id="vg-hub"></div>
+
+  <section class="vg-block vg-extra">
+    <div class="vg-block-head"><span class="mono">EK</span><h2>Bir sonraki basamak (B1)</h2><p>Temel kurs bittikten sonra bakılacak kısa özet sayfalar.</p></div>
+    <div class="vg-unit-grid">
+      <a class="vg-unit-card" href="g-futuro-condicional.html"><div class="top"><span class="n">+</span><span class="lv">B1</span></div><h3>Condicional</h3><p>Hablaría, tendría: kibar rica, tavsiye ve hayal.</p></a>
+      <a class="vg-unit-card" href="g-subjuntivo.html"><div class="top"><span class="n">+</span><span class="lv">B1</span></div><h3>Subjuntivo</h3><p>Gerçeklik değil tutum: istek, şüphe, duygu.</p></a>
+    </div>
+  </section>
+</main>
+
+<footer>Vamos <span class="mono">·</span> gramer <span class="mono">·</span> özel ders öğrencileri için hazırlandı</footer>
+<script src="assets/grammar/index.js"></script>
+<script src="assets/grammar/engine.js"></script>
+<script>VG.hub();</script>
+</body>
+</html>
